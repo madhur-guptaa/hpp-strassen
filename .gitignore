@@ -1,0 +1,29 @@
+# --- Build & Compiled Files ---
+cmake-build-debug/
+cmake-build-release/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.obj
+*.dylib
+*.dSYM/
+
+# --- IDE Settings ---
+.idea/
+.vscode/
+*.swp
+
+# --- OS Junk ---
+.DS_Store
+
+# --- Generated Data (Crucial to ignore) ---
+input_matrices.txt
+timings.txt
+
+# --- Executables ---
+# Assuming your executable is named this based on CMakeLists.txt
+High_Performance_Programming
+*.exe
+*.out
